@@ -35,6 +35,7 @@ I enjoy exploring datasets, identifying trends, and presenting insights through 
 Here are some of my analytics projects:
 
 - **Sales Data Analysis:** Analyzing sales performance, revenue, and business trends using Excel.
+- **HR Analytics Dashboard:**Analyzing employee data, workforce distribution, salary trends, and attrition using Power BI.
 
 ---
 
