@@ -69,7 +69,7 @@ async function loadPortfolio() {
   if (about) {
     $("aboutText").textContent = about.description || "";
     $("heroIntro").textContent =
-      about.extra?.intro || herointro.description || "";
+      about.extra?.intro || "Power BI | Excel | SQL | Python";
     $("heroName").textContent =
       about.extra?.name || "Rifka Rajab";
     $("heroRole").textContent =
